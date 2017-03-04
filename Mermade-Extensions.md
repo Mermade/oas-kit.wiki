@@ -1,0 +1,12 @@
+|key|specs|type|count|example|
+|---|---|---|---|---|
+x-mashery-id|300|string|300|D:\nodejs\openapi_specifications\mashery\dev.battle.net\WoW-Communitys---US\1.0.0\swagger.json
+x-logo|106|object|106|D:\nodejs\openapi_specifications\aws\sdb\2009-04-15\swagger.json
+x-release|102|string|102|D:\nodejs\openapi_specifications\aws\sdb\2009-04-15\swagger.json
+x-amazon-apigateway-authtype|99|string|99|D:\nodejs\openapi_specifications\aws\sdb\2009-04-15\swagger.json
+x-waiters|28|object|96|D:\nodejs\openapi_specifications\aws\rds\2013-09-09\swagger.json
+x-aws-exception|13|boolean|772|D:\nodejs\openapi_specifications\aws\sdb\2009-04-15\swagger.json
+x-pattern|7|string|33|D:\nodejs\openapi_specifications\aws\ssm\2014-11-06\swagger.json
+x-is-map|5|boolean|388|D:\nodejs\openapi_specifications\Yammer\swagger.json
+x-annotations|2|object|370|D:\nodejs\openapi_specifications\mashery\api.penton.com\Price-Digest-V1\1\swagger.json
+x-amz-security-token|1|object|1|D:\nodejs\openapi_specifications\aws\s3\2006-03-01\swagger.json
