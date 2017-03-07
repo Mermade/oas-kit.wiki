@@ -1,0 +1,10 @@
+|format|specs|count|example|
+|---|---|---|---|
+date-time|105|303|D:\nodejs\openapi_specifications\mashery\api.tmsapi.com\OnConnect-Data-Deliverys\1.1\swagger.json
+double|40|72|D:\nodejs\openapi_specifications\mashery\api.edmunds.com\Inventory\1.0.0\swagger.json
+date|32|484|D:\nodejs\openapi_specifications\mashery\api.tmsapi.com\OnConnect-Data-Deliverys\1.1\swagger.json
+password|16|48|D:\nodejs\openapi_specifications\aws\s3\2006-03-01\swagger.json
+float|10|20|D:\nodejs\openapi_specifications\mashery\api.tomtom.com\Online-Routing\1.0.0\swagger.json
+int64|9|89|D:\nodejs\openapi_specifications\mashery\api.airfranceklm.com\LE-Flying-Blue\1.0.0\swagger.json
+int32|7|51|D:\nodejs\openapi_specifications\mashery\api.airfranceklm.com\LE-Flying-Blue\1.0.0\swagger.json
+uri|2|2|D:\nodejs\openapi_specifications\mashery\api-test.klm.com\ITE1-Travel\1.0.0\swagger.json
