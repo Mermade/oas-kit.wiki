@@ -1,6 +1,6 @@
 From a sample of files named `swagger.json` or `swagger.yaml` from **non-fork** GitHub repositories, totalling 1553 definitions:
 
-|format|specs|count|example|
+|format|definitions|instances|example|
 |---|---|---|---|
 int32|588|13148|[D:\nodejs\analysis\defs\zemacik@angular2-swagger-apiclient-generator-tests-apis-swagger.json.yaml](https://raw.githubusercontent.com/wso2/carbon-apimgt/master/components/apimgt/org.wso2.carbon.apimgt.core/src/test/resources/swagger.json)
 int64|412|6852|[D:\nodejs\analysis\defs\zalando@intellij-swagger-src-test-resources-testing-completion-field-partial-yaml-swagger.yaml](https://raw.githubusercontent.com/wso2/carbon-apimgt/master/components/apimgt/org.wso2.carbon.apimgt.core/src/test/resources/swagger.json)
