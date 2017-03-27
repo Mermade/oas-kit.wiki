@@ -1,6 +1,6 @@
 From a sample of files named `swagger.json` or `swagger.yaml` from **non-fork** GitHub repositories, totalling 1553 definitions:
 
-|key|specs|type|count|example|
+|key|definitions|type|instances|example|
 |---|---|---|---|---|
 x-swagger-router-controller|198|string|2335|[D:\nodejs\analysis\defs\yyssc@sanhu-src-swagger-swagger.yaml](https://raw.githubusercontent.com/yyssc/sanhu/master/src/swagger/swagger.yaml)
 x-swagger-pipe|59|string|65|[D:\nodejs\analysis\defs\vmaudgalya@medical-server-api-swagger-swagger.yaml](https://raw.githubusercontent.com/vmaudgalya/medical/master/server/api/swagger/swagger.yaml)
