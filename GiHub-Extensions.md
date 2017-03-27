@@ -1,6 +1,7 @@
+From a sample of files named `swagger.json` or `swagger.yaml` from **non-fork** GitHub repositories, totalling 1553 definitions:
+
 |key|specs|type|count|example|
 |---|---|---|---|---|
-x-origin|1553|object|1553|[D:\nodejs\analysis\defs\Zhengzl15@onos-securearp-apps-vtnweb-target-swagger.json.yaml](https://raw.githubusercontent.com/Zhengzl15/onos-securearp/master/apps/vtnweb/target/swagger.json)
 x-swagger-router-controller|198|string|2335|[D:\nodejs\analysis\defs\yyssc@sanhu-src-swagger-swagger.yaml](https://raw.githubusercontent.com/yyssc/sanhu/master/src/swagger/swagger.yaml)
 x-swagger-pipe|59|string|65|[D:\nodejs\analysis\defs\vmaudgalya@medical-server-api-swagger-swagger.yaml](https://raw.githubusercontent.com/vmaudgalya/medical/master/server/api/swagger/swagger.yaml)
 x-accepts|48|string|180|[D:\nodejs\analysis\defs\TechEmpower@FrameworkBenchmarks-frameworks-Java-light-java-src-main-resources-config-swagger.json.yaml](https://raw.githubusercontent.com/TechEmpower/FrameworkBenchmarks/master/frameworks/Java/light-java/src/main/resources/config/swagger.json)
