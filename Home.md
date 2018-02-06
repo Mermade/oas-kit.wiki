@@ -2,5 +2,4 @@
 
 ## Mirrors
 
-* http://openapi-converter.appspot.com/
 * https://openapi-converter.hrmny.pw/
