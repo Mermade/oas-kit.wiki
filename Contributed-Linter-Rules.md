@@ -53,7 +53,7 @@ description: Reference objects must be present
 truthy: reference
 ```
 
-#### `headers-must-be-pascal-cased` by [@pderaaij](https://github.com/pderaaij)
+#### `response-must-be-integer` by [@pderaaij](https://github.com/pderaaij)
 
 ```yaml
  name: response-must-be-integer
